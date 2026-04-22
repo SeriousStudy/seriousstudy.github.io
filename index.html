@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WPrime | Coming Soon</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0b1d3a, #000);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.container {
+    text-align: center;
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0, 140, 255, 0.2);
+}
+
+/* Heading */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+/* Subtitle */
+p {
+    color: #cfd8e3;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Time Box */
+.time-box {
+    margin: 20px 0;
+    font-size: 0.95rem;
+    color: #9fb3c8;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #0a84ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    background: #0066cc;
+}
+
+/* Fade Animation */
+.container {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚧 Website Under Development</h1>
+
+<p>We are currently working on something amazing for you.</p>
+<p>Our website will be live soon with exciting features and services.</p>
+
+<div class="time-box">
+    <div id="date"></div>
+    <div id="time"></div>
+</div>
+
+<a class="whatsapp-btn"
+href="https://wa.me/918449023953?text=Hey%20Sir%2C%20I%20am%20from%20wprime.in"
+target="_blank">
+💬 Contact on WhatsApp
+</a>
+
+</div>
+
+<script>
+function updateTime() {
+    const now = new Date();
+
+    document.getElementById("time").innerText =
+        now.toLocaleTimeString();
+
+    document.getElementById("date").innerText =
+        now.toDateString();
+}
+
+setInterval(updateTime, 1000);
+updateTime();
+</script>
+
+</body>
+</html>
